@@ -1,0 +1,82 @@
+{
+  "slug": "backtalk",
+  "name": "Backtalk",
+  "order": 2,
+  "status": "live",
+  "app_store_url": "https://apps.apple.com/app/id6806405930",
+  "meta": {
+    "title": "Backtalk",
+    "description": "Backtalk — a two-player party game for iOS. One of you records a word, the app plays it backwards, the other copies the gibberish. Reverse that and the word comes back. No accounts, no tracking, and your recordings never leave your phone."
+  },
+  "index": {
+    "description": "A party game built on one trick. One player records a word, the app plays it backwards, and the next player mimics the gibberish — reverse that and the original word comes back out."
+  },
+  "hero": {
+    "eyebrow": "iOS · English & Ukrainian",
+    "title": "Say it backwards. Backwards.",
+    "lede": [
+      "One of you says a word. The app plays it in reverse. The other copies the gibberish — and when the app reverses <em>that</em>, the word comes back out, in their voice.",
+      "When it lands it is uncanny. When it does not, which at first is nearly always, it is much funnier."
+    ],
+    "media": { "kind": "icon", "src": "icon.png" }
+  },
+  "sections": [
+    {
+      "type": "steps",
+      "title": "How a round works",
+      "sub": "Four parts, two of them recorded by a person and two derived from those.",
+      "items": [
+        "Player A records one short word. Player B never sees it.",
+        "The app reverses it. Player B hears only gibberish — slowly, on a loop, as many times as they want.",
+        "Player B copies that gibberish as closely as they can.",
+        "The app reverses their attempt. You listen to the result together."
+      ]
+    },
+    {
+      "type": "features",
+      "title": "What it does, and does not",
+      "sub": "The restraint is deliberate. Most of it is what makes the game work.",
+      "columns": 3,
+      "items": [
+        {
+          "title": "You cannot cheat it",
+          "text": "The prompt is silenced while the copy is being recorded. That is built into the audio engine, not left to good manners: if the original were audible, the reveal would just replay the first player’s voice."
+        },
+        {
+          "title": "Nothing is judged",
+          "text": "No speech recognition, no score, no leaderboard. Whether it worked is settled by the two of you arguing about what you just heard."
+        },
+        {
+          "title": "Share the disasters",
+          "text": "Any round exports as one video with all four parts in order. It is the funniest thing the app makes, and the fastest way to explain the game to someone who has not played."
+        },
+        {
+          "title": "Play it again",
+          "text": "Every round is saved with both voices. Hand the phone to someone who was not there: the app plays them the word backwards and they guess it, with the answer hidden until you reveal it."
+        },
+        {
+          "title": "Private by default",
+          "text": "No account, no sign-up, no analytics, and no ads unless you tap to watch one for a bonus round. Recordings never leave the device."
+        },
+        {
+          "title": "Two people, one phone",
+          "text": "No second device, no lobby, no timer. Record, pass, copy, listen. Every round saves itself, so nobody has to remember to."
+        }
+      ]
+    },
+    {
+      "type": "callouts",
+      "items": [
+        {
+          "title": "Free to play",
+          "text": "A handful of rounds are free and refill on their own after a few hours. Replays, retakes, labels and sharing never use one up. Ran out? Watch a short ad for a bonus round, if you want to. Backtalk Premium removes the limit and never shows an ad — weekly or monthly. Current prices are shown in the app."
+        },
+        {
+          "title": "Start with one syllable",
+          "text": "Cat, dog, hi, no. Short words reverse into something a person can actually imitate; a whole phrase does not. Nobody gets it first time — that is the joke, not a fault."
+        }
+      ]
+    }
+  ],
+  "support": { "email": "anliviocorp@gmail.com", "text": "Questions, or a bug worth hearing about?" }
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "greekverse",
+  "name": "Greekverse",
+  "order": 5,
+  "status": "coming_soon",
+  "meta": {
+    "title": "Greekverse",
+    "description": "Greekverse — Greek mythology for iOS. 176 gods, Titans, heroes and monsters connected in one living sky. In English and Ukrainian. No accounts, no ads, no tracking."
+  },
+  "index": {
+    "description": "Greek mythology in one living night sky. Travel the family ties of 176 gods, Titans, heroes, and monsters, from Chaos to the heroes of Troy — with real ancient art and no accounts, ads, or tracking."
+  },
+  "hero": {
+    "title": "Greekverse",
+    "lede": [
+      "Greek mythology, connected. Gods, Titans, heroes and monsters in one living night sky."
+    ],
+    "media": { "kind": "icon", "src": "icon.png" }
+  },
+  "sections": [
+    {
+      "type": "features",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Travel the Cosmos",
+          "text": "Put any figure at the centre and watch their family orbit around them. Tap a relative to travel to them, from Chaos to the heroes of Troy."
+        },
+        {
+          "title": "Stories, not summaries",
+          "text": "Each figure has a full story, facts, family and worship — told in plain, readable language."
+        },
+        {
+          "title": "Real ancient art",
+          "text": "Statues, painted vases and paintings from museum collections, every image public domain or openly licensed."
+        },
+        {
+          "title": "The whole Pantheon",
+          "text": "A zoomable map lays out every generation at once: 176 gods, Titans, heroes, mortals and monsters."
+        },
+        {
+          "title": "When myths disagree",
+          "text": "Ancient poets told the same story differently. See the best-known version and the others side by side."
+        },
+        {
+          "title": "English & Ukrainian",
+          "text": "Every story, name and screen in both languages. No accounts, no ads, no tracking."
+        }
+      ]
+    }
+  ],
+  "support": { "email": "anliviocorp@gmail.com", "text": "Greekverse collects no data." }
+}

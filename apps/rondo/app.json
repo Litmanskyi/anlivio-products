@@ -1,0 +1,80 @@
+{
+  "slug": "rondo",
+  "name": "Rondo",
+  "order": 4,
+  "status": "live",
+  "app_store_url": "https://apps.apple.com/app/id6798016716",
+  "meta": {
+    "title": "Rondo",
+    "description": "Rondo — a focused interval timer for iOS. Build a timer once, run it entirely offline, no account required."
+  },
+  "index": {
+    "description": "A focused offline interval timer. Build quick work/rest loops or layered sequences for workouts, practice, and study — no account, sync, or analytics."
+  },
+  "hero": {
+    "eyebrow": "Offline iOS interval timer",
+    "title": "Timers that match the routine.",
+    "lede": [
+      "Rondo is a focused interval timer for people who need more than a single loop. Build a quick work/rest timer or a layered sequence, then run it again without sign-in, sync, or setup drag."
+    ],
+    "secondary": { "label": "See the app", "href": "#preview" },
+    "media": {
+      "kind": "framed",
+      "src": "img/home.png",
+      "alt": "Rondo iOS app home screen preview",
+      "width": 1206,
+      "height": 2622,
+      "anchor": "preview"
+    }
+  },
+  "sections": [
+    {
+      "type": "facts",
+      "style": "spec",
+      "items": [
+        { "label": "Storage", "value": "On device" },
+        { "label": "Accounts", "value": "Not required" },
+        { "label": "Timer style", "value": "Quick or custom" }
+      ]
+    },
+    {
+      "type": "features",
+      "title": "Built for repeatable sessions.",
+      "sub": "Rondo keeps the interaction surface small, the information hierarchy direct, and the timer model flexible enough for workouts, practice blocks, study cycles, and personal routines.",
+      "columns": 4,
+      "items": [
+        {
+          "marker": "01",
+          "title": "Fast starts",
+          "text": "Open, tap New, and build a simple interval before your warm-up ends."
+        },
+        {
+          "marker": "02",
+          "title": "Nested routines",
+          "text": "Mix phases, sets, and repeat blocks for training, focus, rehearsals, or recovery."
+        },
+        {
+          "marker": "03",
+          "title": "True offline data",
+          "text": "No account, analytics, servers, or background network calls. Your data stays local."
+        },
+        {
+          "marker": "04",
+          "title": "Reliable alerts",
+          "text": "Use sound, haptics, speech, and local notifications that keep timers understandable."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Private by default.",
+      "text": [
+        "Timers, history, settings, alerts, backups, and spoken cues are handled locally. Rondo does not collect analytics or operate a server that the app talks to."
+      ],
+      "actions": [
+        { "label": "Terms", "href": "https://legal.anlivio.com/rondo/terms/", "kind": "button" }
+      ]
+    }
+  ],
+  "support": { "email": "anliviocorp@gmail.com" }
+}

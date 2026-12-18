@@ -1,0 +1,142 @@
+{
+  "slug": "atlume",
+  "name": "Atlume",
+  "order": 1,
+  "status": "live",
+  "app_store_url": "https://apps.apple.com/app/id6812978542",
+  "meta": {
+    "title": "Atlume — Travel Map From Your Photos",
+    "description": "Atlume turns the locations in your photo library into a map of every country, region and city you've visited. Automatically, on your iPhone. No check-ins, no account, and your photos never leave your device."
+  },
+  "index": {
+    "description": "Your photos already know where you've been. Atlume reads their locations and maps the countries, regions, and cities you've visited — automatically, entirely on device."
+  },
+  "hero": {
+    "eyebrow": "Travel map from your photos",
+    "title": "Your photos already know where you’ve\u00a0been.",
+    "lede": [
+      "Atlume turns the locations in your photo library into a map of every country, region and city you’ve visited. Automatically, on your iPhone. No check-ins: no photo, no place."
+    ],
+    "secondary": { "label": "How it stays private →", "href": "#privacy" },
+    "media": {
+      "kind": "framed",
+      "src": "img/map-light.webp",
+      "dark": "img/map-dark.webp",
+      "alt": "Atlume's map screen: 14 of 195 countries visited, with the visited countries highlighted on a world map.",
+      "width": 640,
+      "height": 1391
+    },
+    "graticule": true,
+    "stage_note": "Collect places. Not things."
+  },
+  "sections": [
+    {
+      "type": "facts",
+      "style": "stat",
+      "label": "Atlume in numbers",
+      "items": [
+        { "value": "195", "label": "countries to collect" },
+        { "value": "0", "label": "check-ins to make" },
+        { "value": "0", "label": "photos uploaded" },
+        { "value": "Free", "label": "no ads, no account" }
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "Explore a brighter world",
+      "title": "Every place, proven by a photo.",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Down to the photo",
+          "text": "Tap a country, then its regions, its cities, and the photos you took there.",
+          "span": 2,
+          "trail": {
+            "label": "Country, then region, then city, then photos",
+            "items": ["Country", "Region", "City", "Photos"],
+            "sep": "›"
+          }
+        },
+        {
+          "title": "Any year",
+          "text": "Look back at a single year, or everything at once.",
+          "chips": [
+            { "text": "All Time", "highlight": true },
+            { "text": "2026" },
+            { "text": "2025" },
+            { "text": "2024" }
+          ]
+        },
+        {
+          "title": "Trips, as a route",
+          "text": "Month by month, or year by year from country to country. Your latest trip and most visited country, home left out.",
+          "trail": { "items": ["UA", "ES", "PT"], "sep": "→", "code": true }
+        },
+        {
+          "title": "A moment for each new country",
+          "text": "New countries get a celebration. Share a card of your map, with every place or countries only.",
+          "chips": [
+            { "text": "✦ New country", "highlight": true },
+            { "text": "Share card" }
+          ]
+        },
+        {
+          "title": "You stay in control",
+          "tags": ["Change location", "Exclude a photo", "Remove a layover", "Needs Review", "Search"]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "label": "Screens from Atlume",
+      "note": "Shown with Atlume’s built-in demo data.",
+      "items": [
+        {
+          "src": "img/history-trips-light.webp",
+          "dark": "img/history-trips-dark.webp",
+          "alt": "Travels: latest trip Japan, most visited Ukraine, and trips listed by month.",
+          "caption": "Travels",
+          "width": 640,
+          "height": 1391
+        },
+        {
+          "src": "img/map-light.webp",
+          "dark": "img/map-dark.webp",
+          "alt": "The map with visited countries highlighted and counts of countries, regions, cities and photos.",
+          "caption": "Your map",
+          "width": 640,
+          "height": 1391,
+          "center": true
+        },
+        {
+          "src": "img/map-countries-light.webp",
+          "dark": "img/map-countries-dark.webp",
+          "alt": "Countries grouped by continent: Europe, 12 of 44, with France, Portugal and Spain.",
+          "caption": "By continent",
+          "width": 640,
+          "height": 1391
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "id": "privacy",
+      "eyebrow": "Private by design",
+      "title": "Your photos never leave your iPhone.",
+      "points": [
+        "Your map is built on your device, from built-in map data.",
+        "No account, no servers of ours, no ads, no tracking.",
+        "To name cities, Atlume asks Apple’s geocoding service about one point per area of about 1\u00a0km. Never your photos."
+      ],
+      "actions": [
+        { "label": "Read the Privacy Policy →", "href": "https://legal.anlivio.com/atlume/privacy/", "kind": "link" }
+      ]
+    },
+    {
+      "type": "closing",
+      "title": "Collect places. Not things.",
+      "text": "Your whole map is free: every country, region, city and year. In English and Ukrainian, light and dark."
+    }
+  ],
+  "support": { "email": "anliviocorp@gmail.com" }
+}

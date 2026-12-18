@@ -1,0 +1,79 @@
+{
+  "slug": "oops",
+  "name": "Oops",
+  "order": 3,
+  "status": "live",
+  "app_store_url": "https://apps.apple.com/app/id6799032373",
+  "meta": {
+    "title": "Oops",
+    "description": "Oops — a personal habit-awareness app for iOS. Track what you want to limit, log it, and see how your days add up. Local-only, no account required."
+  },
+  "index": {
+    "description": "A personal habit-awareness app. Define what you want to limit, log it as it happens, and see how your days add up — no account, sync, or analytics."
+  },
+  "hero": {
+    "eyebrow": "Personal habit-awareness for iOS",
+    "title": "Notice what adds up.",
+    "lede": [
+      "Oops is a personal habit-awareness tool for people who want to notice a pattern, not fight a spreadsheet. Define what you want to limit, log it as it happens, and see how your days add up over time."
+    ],
+    "secondary": { "label": "Read privacy", "href": "https://legal.anlivio.com/oops/privacy/" },
+    "media": {
+      "kind": "render",
+      "src": "img/preview.png",
+      "alt": "Oops iOS app home screen preview",
+      "width": 1284,
+      "height": 2778
+    }
+  },
+  "sections": [
+    {
+      "type": "facts",
+      "style": "spec",
+      "items": [
+        { "label": "Storage", "value": "On device" },
+        { "label": "Accounts", "value": "Not required" },
+        { "label": "What it tracks", "value": "Whatever you define" }
+      ]
+    },
+    {
+      "type": "features",
+      "title": "Built for quiet self-awareness.",
+      "sub": "Oops keeps the interaction surface small and the data model simple: limits you set, entries you log, and a day view that shows how it's going — nothing else.",
+      "columns": 4,
+      "items": [
+        {
+          "marker": "01",
+          "title": "Define your own limits",
+          "text": "Pick exactly what you want to be more aware of — no preset categories forced on you."
+        },
+        {
+          "marker": "02",
+          "title": "Log in a tap",
+          "text": "Quick entries that add up to a clear picture of the day, without friction."
+        },
+        {
+          "marker": "03",
+          "title": "True offline data",
+          "text": "No account, analytics, servers, or background network calls. Your data stays local."
+        },
+        {
+          "marker": "04",
+          "title": "See it add up",
+          "text": "Daily completion and simple trends show how the habit is actually going."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Private by default.",
+      "text": [
+        "Limits, entries, and settings are handled locally. Oops does not collect analytics or operate a server that the app talks to, and it isn't a medical or nutrition tool."
+      ],
+      "actions": [
+        { "label": "Terms", "href": "https://legal.anlivio.com/oops/terms/", "kind": "button" }
+      ]
+    }
+  ],
+  "support": { "email": "anliviocorp@gmail.com" }
+}

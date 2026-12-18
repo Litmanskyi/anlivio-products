@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta name="robots" content="{{robots}}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="{{favicon}}">
+<link rel="apple-touch-icon" href="{{touch_icon}}">
+<link rel="stylesheet" href="{{css}}">
+</head>
+<body class="{{page_kind}}">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand" href="{{home}}"><img class="brand-logo" src="{{logo}}" alt="Anlivio" height="22"><span class="brand-pill">Apps</span></a>
+<nav class="site-nav" aria-label="Site"><a href="{{home}}"{{current_home}}>All apps</a></nav>
+</div>
+</header>
+{{appbar}}
+<main id="main" class="{{main_class}}">{{body}}</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<div class="footer-brand">
+<img class="footer-logo" src="{{logo}}" alt="Anlivio" height="18">
+<p>&copy; {{year}} Anton Litmanskyi</p>
+</div>
+<nav class="footer-nav" aria-label="Footer">{{footer_nav}}</nav>
+</div>
+</footer>
+</body>
+</html>
