@@ -4,18 +4,19 @@
   "order": 2,
   "status": "live",
   "app_store_url": "https://apps.apple.com/app/id6806405930",
+  "smart_banner": true,
   "meta": {
     "title": "Backtalk",
-    "description": "Backtalk — a two-player party game for iOS. One of you records a word, the app plays it backwards, the other copies the gibberish. Reverse that and the word comes back. No accounts, no tracking, and your recordings never leave your phone."
+    "description": "Backtalk — a reverse audio party game for iOS, for one to six players on one phone. Say a word, hear it backwards, copy the gibberish, then flip it back. No account needed."
   },
   "index": {
-    "description": "A party game built on one trick. One player records a word, the app plays it backwards, and the next player mimics the gibberish — reverse that and the original word comes back out."
+    "description": "A party game built on one trick. One player records a word, the app plays it backwards, and the others mimic the gibberish — reverse that and the original word comes back out."
   },
   "hero": {
     "eyebrow": "iOS · English & Ukrainian",
     "title": "Say it backwards. Backwards.",
     "lede": [
-      "One of you says a word. The app plays it in reverse. The other copies the gibberish — and when the app reverses <em>that</em>, the word comes back out, in their voice.",
+      "One of you says a word. The app plays it in reverse. Everyone else copies the gibberish — and when the app reverses <em>that</em>, the word comes back out, in their voices.",
       "When it lands it is uncanny. When it does not, which at first is nearly always, it is much funnier."
     ],
     "media": { "kind": "icon", "src": "icon.png" }
@@ -24,12 +25,12 @@
     {
       "type": "steps",
       "title": "How a round works",
-      "sub": "Four parts, two of them recorded by a person and two derived from those.",
+      "sub": "One word, its reverse, and every attempt flipped back.",
       "items": [
-        "Player A records one short word. Player B never sees it.",
-        "The app reverses it. Player B hears only gibberish — slowly, on a loop, as many times as they want.",
-        "Player B copies that gibberish as closely as they can.",
-        "The app reverses their attempt. You listen to the result together."
+        "One player records a short word. Nobody else sees it.",
+        "The app reverses it. The others hear only gibberish — slowly, on a loop, as many times as they want.",
+        "One by one, they copy that gibberish as closely as they can.",
+        "The app reverses every attempt. You listen together and see who came closest."
       ]
     },
     {
@@ -43,8 +44,8 @@
           "text": "The prompt is silenced while the copy is being recorded. That is built into the audio engine, not left to good manners: if the original were audible, the reveal would just replay the first player’s voice."
         },
         {
-          "title": "Nothing is judged",
-          "text": "No speech recognition, no score, no leaderboard. Whether it worked is settled by the two of you arguing about what you just heard."
+          "title": "Who got closest",
+          "text": "The phone scores how close each copy sounds and crowns the best one. It listens to sound, not meaning, so arguing with it is part of the game."
         },
         {
           "title": "Share the disasters",
@@ -52,15 +53,15 @@
         },
         {
           "title": "Play it again",
-          "text": "Every round is saved with both voices. Hand the phone to someone who was not there: the app plays them the word backwards and they guess it, with the answer hidden until you reveal it."
+          "text": "Rounds are saved with every voice: 3 days on the free plan, longer with Premium, and favourites stay. Replay the best fails in a robot or monster voice."
         },
         {
           "title": "Private by default",
-          "text": "No account, no sign-up, no analytics, and no ads unless you tap to watch one for a bonus round. Recordings never leave the device."
+          "text": "No account, no sign-up, and no ads unless you tap to watch one for a bonus. Recordings never leave the device; anonymous usage statistics can be turned off in Settings."
         },
         {
-          "title": "Two people, one phone",
-          "text": "No second device, no lobby, no timer. Record, pass, copy, listen. Every round saves itself, so nobody has to remember to."
+          "title": "Up to six, one phone",
+          "text": "No second device, no lobby, no timer. Record, pass, copy, listen. Nobody around? Play the solo challenges and the daily word."
         }
       ]
     },
@@ -69,7 +70,7 @@
       "items": [
         {
           "title": "Free to play",
-          "text": "A handful of rounds are free and refill on their own after a few hours. Replays, retakes, labels and sharing never use one up. Ran out? Watch a short ad for a bonus round, if you want to. Backtalk Premium removes the limit and never shows an ad — weekly or monthly. Current prices are shown in the app."
+          "text": "A handful of rounds are free and refill on their own after a few hours. Replays, retakes, labels and sharing never use one up. Ran out? Watch a short ad for a bonus round, if you want to. Premium removes the limit and never shows an ad: a 24-hour Party Pass, monthly, or once for life. Current prices are shown in the app."
         },
         {
           "title": "Start with one syllable",

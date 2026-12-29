@@ -222,12 +222,13 @@ def ensure_assets() -> None:
 def page(template: str, *, title: str, description: str, canonical: str, root: str, body: str,
          page_kind: str, year: int, appbar: str = "", footer_nav: str = "", current_home: str = "",
          robots: str = "index,follow", main_class: str = "page-main",
-         favicon: str = "", touch_icon: str = "") -> str:
+         favicon: str = "", touch_icon: str = "", app_store_id: str = "") -> str:
     return fill(template, {
         "title": esc(title),
         "description": esc(description),
         "canonical": esc(canonical),
         "robots": robots,
+        "smart_banner": f'<meta name="apple-itunes-app" content="app-id={esc(app_store_id)}">\n' if app_store_id else "",
         "favicon": favicon or url("assets/favicon-32x32.png", root),
         "touch_icon": touch_icon or url("assets/apple-touch-icon.png", root),
         "css": url("assets/products.css", root),
@@ -559,7 +560,8 @@ def build_app(app: dict, template: str, year: int) -> None:
         template, title=f"{app['meta']['title']} | Anlivio Apps", description=app["meta"]["description"],
         canonical=f"{SITE}/{slug}/", root=root, body="\n".join(blocks), page_kind="is-app", year=year,
         appbar=appbar, footer_nav=footer_nav_html("../", app), main_class="app-main",
-        favicon=url(f"{slug}/favicon-32.png", root), touch_icon=url(f"{slug}/apple-touch-icon.png", root)))
+        favicon=url(f"{slug}/favicon-32.png", root), touch_icon=url(f"{slug}/apple-touch-icon.png", root),
+        app_store_id=app.get("app_store_url", "").rpartition("/id")[2] if app.get("smart_banner") else ""))
 
 
 def build_404(template: str, year: int) -> None:

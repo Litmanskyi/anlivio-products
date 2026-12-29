@@ -47,6 +47,7 @@ Images and the stylesheet are linked with `?v=<sha256 prefix>`, so a changed fil
 
 ```
 slug, name, order, status: live | coming_soon, app_store_url (required when live)
+smart_banner: true                        optional: Safari shows its App Store banner on the page
 meta:   { title, description }              page <title> and meta description
 index:  { description }                     the card text on the index
 hero:   { eyebrow?, title, lede: [text], secondary?: {label, href},
